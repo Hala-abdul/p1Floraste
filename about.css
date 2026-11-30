@@ -132,7 +132,7 @@ footer{
         flex-wrap: wrap;          
         justify-content: center;  
         gap: 15px;                
-
+    }
     nav a, .register a {
         font-size: 18px;         
         margin-left: 0;           
